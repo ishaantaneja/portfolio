@@ -25,7 +25,7 @@ export const story = [
   {
     phase: '03',
     title: 'Defense first',
-    body: 'CompTIA Security+, TryHackMe SOC L1 (Top 7%), a hybrid SOC home lab, and Codingal SME work to stay sharp while hunting the next seat.',
+    body: 'CompTIA Security+, TryHackMe SOC L1 (Ranked Top 7%), a hybrid SOC home lab, and Codingal SME work to stay sharp while hunting the next seat.',
   },
   {
     phase: '04',
@@ -98,7 +98,7 @@ export const projects = [
     date: 'Jan 2026+',
     tags: ['Wireshark', 'IOC', 'Alert Triage'],
     summary:
-      'Top 7% path ranking. 50+ hours across Wireshark, alert monitoring, case reports, phishing analysis, and IOC hunting.',
+      'Ranked Top 7% on the SOC L1 path. 50+ hours across Wireshark, alert monitoring, case reports, phishing analysis, and IOC hunting.',
   },
 ]
 

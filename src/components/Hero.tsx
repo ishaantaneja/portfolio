@@ -67,10 +67,9 @@ export function Hero() {
           </a>
         </div>
 
-        <div className="hero-enter hero-enter-delay-5 mt-14 grid gap-3 sm:grid-cols-3">
+        <div className="hero-enter hero-enter-delay-5 mt-14 grid gap-3 sm:max-w-xl sm:grid-cols-2">
           {[
             { k: 'Focus', v: 'SOC Analyst' },
-            { k: 'Base', v: 'Dubai · Remote-ready' },
             { k: 'Cert', v: 'CompTIA Security+' },
           ].map((item) => (
             <TiltCard key={item.k} maxTilt={12}>
