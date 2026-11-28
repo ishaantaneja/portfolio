@@ -1,235 +1,201 @@
+/**
+ * Single source of truth for site copy.
+ * TryHackMe facts verified from the public profile on 28 Nov 2026 (THM Master, /workspace/thm).
+ * Do NOT mark SOC Level 1 as completed and do NOT add a resume link.
+ */
+
 export const profile = {
   name: 'Ishaan Taneja',
+  handle: 'ishaan.taneja',
   title: 'SOC Analyst',
-  subtitle: 'CompTIA Security+ Certified | Ex-Software Engineer at Bank of America',
-  hook: 'A builder who learned how systems are made, then chose to protect them.',
+  subtitle: ['CompTIA Security+ Certified', 'Ex-Software Engineer, Bank of America'],
+  tagline: 'Detect. Investigate. Respond.',
   links: {
-    linkedin: 'https://www.linkedin.com/in/ishaantaneja',
+    email: 'tanejaishaan3@gmail.com',
+    linkedin: 'https://linkedin.com/in/ishaantaneja',
+    github: 'https://github.com/ishaantaneja',
     tryhackme: 'https://tryhackme.com/p/ishaan.taneja',
-    email: 'mailto:tanejaishaan3@gmail.com',
-    emailLabel: 'tanejaishaan3@gmail.com',
   },
 }
 
-export const story = [
-  {
-    phase: '01',
-    title: 'Engineering at scale',
-    body: 'At Bank of America I shipped backend systems and an Unreal Engine virtual banking prototype — work that earned Global Recognition. Building taught me how systems fail when they are not designed to be defended.',
-  },
-  {
-    phase: '02',
-    title: 'The pivot',
-    body: 'During a full-stack internship at EazyByts I watched AI collapse the cost of building. The hard problem was no longer shipping features — it was securing what ships.',
-  },
-  {
-    phase: '03',
-    title: 'Defense first',
-    body: 'CompTIA Security+, TryHackMe SOC L1 (Ranked Top 7%), a hybrid SOC home lab, and Codingal SME work to stay sharp while hunting the next seat.',
-  },
-  {
-    phase: '04',
-    title: 'Trajectory',
-    body: 'Near-term: SOC Analyst. Long-term: red team and security research — learn the attacker by watching first.',
-  },
-]
-
-export const experience = [
-  {
-    role: 'Mathematics SME',
-    org: 'Codingal',
-    dates: 'Jan 2025 – Present',
-    location: 'Remote',
-    points: [
-      'Mentored 100+ students across mathematics and problem-solving tracks.',
-      'Sustained a 4.8/5 teaching rating while balancing SOC upskilling.',
-    ],
-  },
-  {
-    role: 'Full-stack Developer Intern',
-    org: 'EazyByts',
-    dates: 'Sep 2025 – Oct 2025',
-    location: 'Remote',
-    points: [
-      'Built a MERN fintech simulator and a high-concurrency event platform serving ~5k users.',
-      'Delivered a JWT-backed CMS portfolio stack; reinforced that secure design is the scarce skill.',
-    ],
-  },
-  {
-    role: 'Sr. Tech. Associate / Backend',
-    org: 'Bank of America',
-    dates: 'Jun 2022 – Apr 2023',
-    location: 'Hyderabad',
-    points: [
-      'Designed FastAPI services and contributed to the GBREG banking portal.',
-      'Built an Unreal Engine virtual banking prototype — Global Recognition (Innovation).',
-      'Produced OWASP-aware API documentation for internal consumers.',
-    ],
-  },
-  {
-    role: 'Teacher Assistant',
-    org: 'Coding Ninjas',
-    dates: 'Sep 2021 – Jan 2022',
-    location: 'Remote',
-    points: [
-      'Supported 200+ learners in DSA with Python and SQL.',
-      'Maintained a 4.7/5 learner rating.',
-    ],
-  },
-]
-
-export const projects = [
-  {
-    title: 'SOC Home Lab — Threat Detection & Adversary Emulation',
-    date: 'Apr 2026',
-    tags: ['Wazuh', 'Sysmon', 'Metasploit', 'Docker', 'WSL2'],
-    summary:
-      'Hybrid SOC lab: Wazuh SIEM on Docker/WSL2, Windows 11 endpoints with Sysmon, Metasploit SYN flood and enumeration sims for alerting, triage, and playbook practice.',
-  },
-  {
-    title: 'Mastercard Cybersecurity Analyst Job Simulation — Social Engineering',
-    date: 'Mar 2026',
-    tags: ['Phishing', 'Risk', 'Awareness'],
-    summary:
-      'Phishing simulations and risk analysis — ~75% risk exposure in HR vs ~38% in Marketing — plus training decks for awareness uplift.',
-  },
-  {
-    title: 'TryHackMe Path — SOC Analyst L1',
-    date: 'Jan 2026+',
-    tags: ['Wireshark', 'IOC', 'Alert Triage'],
-    summary:
-      'Ranked Top 7% on the SOC L1 path. 50+ hours across Wireshark, alert monitoring, case reports, phishing analysis, and IOC hunting.',
-  },
-]
-
-export const skillGroups = [
-  {
-    label: 'SIEM',
-    items: ['Splunk', 'Wazuh', 'Alert triage', 'Log analysis'],
-  },
-  {
-    label: 'EDR',
-    items: ['CrowdStrike', 'Sysmon', 'Windows', 'Linux'],
-  },
-  {
-    label: 'Network',
-    items: [
-      'TCP/IP',
-      'DNS',
-      'HTTP/S',
-      'OSI',
-      'DHCP',
-      'SSH',
-      'AD',
-      'LDAP',
-      'Routing',
-      'NAT',
-      'Firewalls',
-      'ACLs',
-      'VPNs',
-      'Wireshark',
-    ],
-  },
-  {
-    label: 'Threat Intel',
-    items: [
-      'VirusTotal',
-      'AbuseIPDB',
-      'Any.Run',
-      'Hybrid-Analysis',
-      'IOC hunting',
-      'MITRE ATT&CK',
-      'Cyber Kill Chain',
-    ],
-  },
-  {
-    label: 'IR',
-    items: ['Triaging', 'Investigation', 'Escalation', 'RCA', 'Documentation'],
-  },
-  {
-    label: 'Frameworks',
-    items: ['NIST', 'ISO 27001', 'MITRE ATT&CK', 'OWASP Top 10'],
-  },
-  {
-    label: 'Languages',
-    items: ['Python', 'SQL', 'Bash', 'PowerShell', 'HTML'],
-  },
-  {
-    label: 'OS & Cloud',
-    items: [
-      'Windows',
-      'Linux',
-      'GCP (Compute Engine, Pub/Sub, Cloud Run, Cloud SQL)',
-      'VirtualBox',
-      'WSL2',
-      'Docker',
-    ],
-  },
-]
-
-export type Cert = {
-  name: string
-  detail: string
-  badge?: string
-  href?: string
-  featured?: boolean
+export const thm = {
+  rank: 'Top 7%',
+  globalRank: '~178.7k',
+  level: 8,
+  points: '7,088',
+  rooms: 63,
+  badges: 15,
+  bestStreak: 28,
+  socL1Percent: 61,
+  socL1Rooms: '41 / 65',
+  socL1Covered: [
+    'Alert triage & reporting',
+    'EDR · SIEM · SOAR',
+    'Splunk & Elastic basics',
+    'Pyramid of Pain',
+    'Cyber & Unified Kill Chain',
+    'MITRE ATT&CK',
+    'Phishing analysis',
+    'Wireshark',
+    'Web attack, web shell & DDoS detection',
+    'Windows logging',
+    'Intro to malware analysis',
+    'Living off the Land',
+    'Threat intel (hash, IP, domain)',
+  ],
+  rareBadges: [
+    { name: 'Malware Explorer', pct: '2%', note: 'Identified and classified malware types' },
+    { name: 'Web Defender', pct: '2.3%', note: 'Detecting common web-app attacks' },
+    { name: 'Phish Hunter', pct: '4.2%', note: 'Phishing Analysis room series' },
+    { name: 'Defensive Toolsmith', pct: '4.7%', note: 'Essential SOC detection tools' },
+    { name: 'Skilled Navigator', pct: '4.7%', note: 'Finished the Eviction challenge' },
+    { name: 'SOC Apprentice', pct: '5.6%', note: 'How a SOC team operates' },
+    { name: 'First scenario completed', pct: '5.9%', note: 'SOC Simulator' },
+    { name: 'First Step into SOC', pct: '6.9%', note: 'Emerging threats & SOC response' },
+    { name: 'First alert closed', pct: '7.5%', note: 'SOC Simulator' },
+  ],
 }
 
-export const certs: Cert[] = [
+export type CaseStudy = {
+  id: string
+  title: string
+  kind: string
+  source: string
+  scenario: string
+  approach: string
+  tools: string[]
+  mitre?: string
+  placeholder?: boolean
+}
+
+/**
+ * Case studies use only the public challenge brief + skill areas practised.
+ * Findings are left for Ishaan's own write-ups (no invented IOCs or numbers).
+ */
+export const caseStudies: CaseStudy[] = [
   {
-    name: 'CompTIA Security+',
-    detail: 'Verification: 5f0359e88964428cab9d5d0fc7e8e3fc',
-    badge: 'certs/comptia-security-plus-badge.png',
-    featured: true,
+    id: 'summit',
+    title: 'Summit',
+    kind: 'Challenge',
+    source: 'TryHackMe · SOC Level 1',
+    scenario:
+      'A simulated adversary keeps getting past detections. The job: climb the Pyramid of Pain until their tooling and behaviour cost them more than they can afford.',
+    approach:
+      'Moved from easy-to-change indicators (hashes, IPs, domains) up to artifacts, tools and TTPs, tuning detections at each layer.',
+    tools: ['Malware sandbox', 'Detection rules', 'Pyramid of Pain'],
+    mitre: 'Detection engineering',
   },
   {
-    name: 'Forage Cybersecurity Job Simulation',
-    detail: 'Mastercard · Completed Mar 2026',
-    href: 'certs/forage-cybersecurity-job-simulation.pdf',
+    id: 'eviction',
+    title: 'Eviction',
+    kind: 'Challenge',
+    source: 'TryHackMe · SOC Level 1',
+    scenario:
+      'Threat intel warns that a known APT group is targeting the organisation. Before they get a foothold, map how they operate.',
+    approach:
+      'Used the MITRE ATT&CK Navigator to walk the group’s techniques across the kill chain and anticipate where defenders should look. Earned the Skilled Navigator badge (4.7% of users).',
+    tools: ['MITRE ATT&CK Navigator', 'Threat intel'],
+    mitre: 'ATT&CK mapping',
   },
   {
-    name: 'Programming with DSA',
-    detail: 'IBM',
+    id: 'greenholt',
+    title: 'The Greenholt Phish',
+    kind: 'Challenge',
+    source: 'TryHackMe · SOC Level 1',
+    scenario: 'A suspicious email lands with a customer-service team. Decide whether it is malicious and why.',
+    approach:
+      'Analysed headers, sender infrastructure, reply-to mismatches and the attachment, then checked reputation before writing a verdict.',
+    tools: ['Email header analysis', 'File hashing', 'Threat intel lookups'],
+    mitre: 'Phishing · T1566',
   },
   {
-    name: 'Linux Unhatched',
-    detail: 'Cisco · ID: d8e9da29',
+    id: 'snapped',
+    title: 'Snapped Phish-ing Line',
+    kind: 'Challenge',
+    source: 'TryHackMe · SOC Level 1',
+    scenario:
+      'Several employees report suspicious emails. Probe the messages and URLs to expose the wider phishing campaign behind them.',
+    approach:
+      'Pivoted from individual emails to the URLs and infrastructure behind them to trace the wider campaign.',
+    tools: ['PhishTool', 'URLScan.io', 'Threat intel'],
+    mitre: 'Phishing · T1566',
   },
   {
-    name: 'Global Recognition | Innovation',
-    detail: 'Bank of America — Unreal Engine virtual banking prototype',
+    id: 'shadowtrace',
+    title: 'Shadow Trace',
+    kind: 'Challenge',
+    source: 'TryHackMe · SOC Level 1',
+    scenario: 'A suspicious file turns up on a host. Work out what it is and trace where the infection came from.',
+    approach:
+      'Static triage of the file, pulled out strings and indicators, then followed the trail back to its source.',
+    tools: ['Malware triage', 'Strings / hashes', 'Threat intel'],
+    mitre: 'Malware analysis',
+  },
+  {
+    id: 'socsim',
+    title: 'SOC Simulator: first scenario',
+    kind: 'Simulation',
+    source: 'TryHackMe · SOC Simulator',
+    scenario:
+      'A live-style alert queue in a simulated SOC: triage, investigate and close alerts with a written report, like a shift on the job.',
+    approach:
+      'Completed a first full scenario and closed a first alert as an L1 analyst would: true or false positive, evidence, escalation call.',
+    tools: ['SIEM', 'Alert triage', 'Case reporting'],
+    mitre: 'Triage & reporting',
   },
 ]
 
-export const education = {
-  degree: 'B.Tech Computer Science & Engineering',
-  school: 'Manipal Institute of Technology',
-  dates: 'Aug 2018 – May 2022',
-}
+/** Projects carried over from the existing site (Ishaan's own content). */
+export const otherProjects: CaseStudy[] = [
+  {
+    id: 'homelab',
+    title: 'SOC Home Lab: threat detection & adversary emulation',
+    kind: 'Home lab · Apr 2026',
+    source: 'Personal project',
+    scenario:
+      'Hybrid SOC lab: Wazuh SIEM on Docker/WSL2 with Windows 11 endpoints running Sysmon.',
+    approach:
+      'Metasploit SYN-flood and enumeration simulations to generate alerts, then triage and playbook practice.',
+    tools: ['Wazuh', 'Sysmon', 'Metasploit', 'Docker', 'WSL2'],
+    mitre: 'Detection lab',
+  },
+  {
+    id: 'mastercard',
+    title: 'Mastercard Cybersecurity Job Simulation',
+    kind: 'Forage · Mar 2026',
+    source: 'Social engineering',
+    scenario: 'Phishing simulations and risk analysis across business units.',
+    approach:
+      'Found ~75% risk exposure in HR vs ~38% in Marketing and built awareness-training decks to close the gap.',
+    tools: ['Phishing simulation', 'Risk analysis', 'Awareness'],
+    mitre: 'Human risk',
+  },
+]
 
-export const leadership = {
-  title: 'Head of PR — Manipal Information Security Team',
-  detail: 'MIT Manipal · AY 2020-21',
-  image: 'certs/mist-head-of-pr-certificate.png',
-}
+export const labPlaceholders = 1
 
-export const volunteering = [
-  'Head of PR — Manipal Information Security Team (AY 2020-21)',
-  'Google Cloud Skills Boost labs & badges',
+export const writeupPlaceholders = [
+  { tag: 'Room walkthrough', hint: 'e.g. a SOC Level 1 room, how you approached it and what you learned' },
+  { tag: 'Incident analysis', hint: 'e.g. an alert from your home lab, start to finish' },
+  { tag: 'Detection note', hint: 'e.g. a Splunk / Elastic query you wrote and why it works' },
+]
+
+export const otherCerts = [
+  { name: 'Mastercard Cybersecurity Job Simulation', detail: 'Forage · Mar 2026', href: 'certs/forage-cybersecurity-job-simulation.pdf' },
+  { name: 'Linux Unhatched', detail: 'Cisco' },
+  { name: 'Programming with DSA', detail: 'IBM' },
+  { name: 'Global Recognition: Innovation', detail: 'Bank of America' },
 ]
 
 export const nav = [
-  { id: 'story', label: 'Story' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'certs', label: 'Certs' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'about', label: 'about' },
+  { id: 'work', label: 'work' },
+  { id: 'certs', label: 'certs' },
+  { id: 'writeups', label: 'write-ups' },
+  { id: 'contact', label: 'contact' },
 ]
 
 /** Resolve a public asset path with Vite base (GitHub Pages project site). */
 export function assetUrl(path: string) {
-  const base = import.meta.env.BASE_URL
-  const clean = path.replace(/^\//, '')
-  return `${base}${clean}`
+  return `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`
 }

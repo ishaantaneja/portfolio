@@ -1,27 +1,31 @@
-import { Nav } from './components/Nav'
-import { Hero } from './components/Hero'
-import { Story } from './components/Story'
-import { Experience } from './components/Experience'
-import { Projects } from './components/Projects'
-import { Skills } from './components/Skills'
-import { Certs } from './components/Certs'
-import { Contact } from './components/Contact'
-import { Footer } from './components/Footer'
+import { useCallback, useState } from 'react'
+import { Boot, shouldBoot } from './components/Boot'
+import { AlertFeed } from './components/AlertFeed'
+import { About, Certs, Contact, Footer, Hero, Nav, Work, Writeups } from './components/Sections'
 
 export default function App() {
+  const [booting, setBooting] = useState(shouldBoot)
+  const done = useCallback(() => setBooting(false), [])
   return (
-    <div className="min-h-screen">
+    <>
+      <a href="#main" className="skip">Skip to content</a>
+      {booting && <Boot onDone={done} />}
+      <div className="bg" aria-hidden="true">
+        <div className="bg__wash" />
+        <div className="bg__hex" />
+        <div className="bg__scan" />
+      </div>
+      <AlertFeed />
       <Nav />
-      <main>
+      <main id="main">
         <Hero />
-        <Story />
-        <Experience />
-        <Projects />
-        <Skills />
+        <About />
+        <Work />
         <Certs />
+        <Writeups />
         <Contact />
       </main>
       <Footer />
-    </div>
+    </>
   )
 }
