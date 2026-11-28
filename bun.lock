@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "cybersec_portfolio",
+      "name": "portfolio",
       "dependencies": {
         "lucide-react": "^1.42.0",
         "react": "^19.2.8",
