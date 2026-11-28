@@ -159,20 +159,7 @@ export const otherProjects: CaseStudy[] = [
     tools: ['Wazuh', 'Sysmon', 'Metasploit', 'Docker', 'WSL2'],
     mitre: 'Detection lab',
   },
-  {
-    id: 'mastercard',
-    title: 'Mastercard Cybersecurity Job Simulation',
-    kind: 'Forage · Mar 2026',
-    source: 'Social engineering',
-    scenario: 'Phishing simulations and risk analysis across business units.',
-    approach:
-      'Found ~75% risk exposure in HR vs ~38% in Marketing and built awareness-training decks to close the gap.',
-    tools: ['Phishing simulation', 'Risk analysis', 'Awareness'],
-    mitre: 'Human risk',
-  },
 ]
-
-export const labPlaceholders = 1
 
 export const writeupPlaceholders = [
   { tag: 'Room walkthrough', hint: 'e.g. a SOC Level 1 room, how you approached it and what you learned' },
@@ -180,15 +167,77 @@ export const writeupPlaceholders = [
   { tag: 'Detection note', hint: 'e.g. a Splunk / Elastic query you wrote and why it works' },
 ]
 
-export const otherCerts = [
-  { name: 'Mastercard Cybersecurity Job Simulation', detail: 'Forage · Mar 2026', href: 'certs/forage-cybersecurity-job-simulation.pdf' },
+export const otherCerts: { name: string; detail: string; href?: string }[] = [
   { name: 'Linux Unhatched', detail: 'Cisco' },
   { name: 'Programming with DSA', detail: 'IBM' },
   { name: 'Global Recognition: Innovation', detail: 'Bank of America' },
 ]
 
+export type Experience = {
+  role: string
+  org: string
+  dates: string
+  location: string
+  points: string[]
+  href?: string
+}
+
+/** Roles from the existing portfolio, newest first. Copy only — nothing invented. */
+export const experience: Experience[] = [
+  {
+    role: 'Mathematics SME',
+    org: 'Codingal',
+    dates: 'Jan 2025 – Present',
+    location: 'Remote',
+    points: [
+      'Mentored 100+ students across mathematics and problem-solving tracks.',
+      'Sustained a 4.8/5 teaching rating while balancing SOC upskilling.',
+    ],
+  },
+  {
+    role: 'Full-stack Developer Intern',
+    org: 'EazyByts',
+    dates: 'Sep 2025 – Oct 2025',
+    location: 'Remote',
+    points: [
+      'Built a MERN fintech simulator and a high-concurrency event platform serving ~5k users.',
+      'Delivered a JWT-backed CMS portfolio stack; reinforced that secure design is the scarce skill.',
+    ],
+  },
+  {
+    role: 'Sr. Tech. Associate / Backend',
+    org: 'Bank of America',
+    dates: 'Jun 2022 – Apr 2023',
+    location: 'Hyderabad',
+    points: [
+      'Designed FastAPI services and contributed to the GBREG banking portal.',
+      'Built an Unreal Engine virtual banking prototype — Global Recognition (Innovation).',
+      'Produced OWASP-aware API documentation for internal consumers.',
+    ],
+  },
+  {
+    role: 'Teacher Assistant',
+    org: 'Coding Ninjas',
+    dates: 'Sep 2021 – Jan 2022',
+    location: 'Remote',
+    points: [
+      'Supported 200+ learners in DSA with Python and SQL.',
+      'Maintained a 4.7/5 learner rating.',
+    ],
+  },
+  {
+    role: 'Head of PR',
+    org: 'Manipal Information Security Team',
+    dates: 'AY 2020–21',
+    location: 'MIT Manipal',
+    href: 'certs/mist-head-of-pr-certificate.png',
+    points: [],
+  },
+]
+
 export const nav = [
   { id: 'about', label: 'about' },
+  { id: 'experience', label: 'experience' },
   { id: 'work', label: 'work' },
   { id: 'certs', label: 'certs' },
   { id: 'writeups', label: 'write-ups' },

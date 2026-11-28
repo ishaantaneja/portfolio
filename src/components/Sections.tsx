@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import {
   assetUrl,
   caseStudies,
-  labPlaceholders,
+  experience,
   nav,
   otherCerts,
   otherProjects,
@@ -137,11 +137,45 @@ export function About() {
             <span className="k">previous</span>{'  '}Software Engineer @ BofA{'\n'}
             <span className="k">focus</span>{'     '}triage · phishing · SIEM{'\n'}
             <span className="k">thm</span>{'       '}Lvl {thm.level} · {thm.points} pts{'\n'}
-            <span className="k">streak</span>{'    '}best {thm.bestStreak} days{'\n'}
-            <span className="k">status</span>{'    '}<span className="ok">● open to SOC roles</span>
+            <span className="k">streak</span>{'    '}best {thm.bestStreak} days
           </pre>
         </div>
       </div>
+    </section>
+  )
+}
+
+
+export function Experience() {
+  return (
+    <section id="experience" className="section">
+      <SectionHead n="02" cmd="cat ./experience.log" title="Experience" />
+      <ol className="timeline">
+        {experience.map((job) => (
+          <li key={`${job.org}-${job.role}`} className="job">
+            <div className="job__when">
+              <time>{job.dates}</time>
+              <span>{job.location}</span>
+            </div>
+            <div className="job__body">
+              <h3>{job.role}</h3>
+              <p className="job__org">{job.org}</p>
+              {job.points.length > 0 && (
+                <ul>
+                  {job.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
+              )}
+              {job.href && (
+                <a className="link job__cert" href={assetUrl(job.href)} target="_blank" rel="noopener noreferrer">
+                  view certificate ↗
+                </a>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
     </section>
   )
 }
@@ -176,27 +210,16 @@ function Case({ c, i }: { c: CaseStudy; i: number }) {
 export function Work() {
   return (
     <section id="work" className="section">
-      <SectionHead n="02" cmd="ls ./cases --sort=recent" title="Projects & labs" />
+      <SectionHead n="03" cmd="ls ./cases --sort=recent" title="Projects & labs" />
       <p className="lede">
         Short case files from hands-on work: the scenario, how I approached it, and the tools involved.
       </p>
       <h3 className="subhead">
-        <span className="pm">#</span> labs &amp; simulations
+        <span className="pm">#</span> home lab
       </h3>
-      <div className="cases">
+      <div className="cases cases--featured">
         {otherProjects.map((c, i) => (
           <Case key={c.id} c={c} i={i} />
-        ))}
-        {Array.from({ length: labPlaceholders }).map((_, i) => (
-          <article key={i} className="case case--empty">
-            <header className="case__head">
-              <span className="case__id">CASE-{String(otherProjects.length + i + 1).padStart(3, '0')}</span>
-              <span className="case__kind">placeholder</span>
-            </header>
-            <h3>Lab write-up slot</h3>
-            <p className="case__src">// TODO(ishaan): add a home-lab case study</p>
-            <p className="muted">Scenario, what you found, how you responded, tools used.</p>
-          </article>
         ))}
       </div>
       <h3 className="subhead">
@@ -204,7 +227,7 @@ export function Work() {
       </h3>
       <div className="cases">
         {caseStudies.map((c, i) => (
-          <Case key={c.id} c={c} i={otherProjects.length + labPlaceholders + i} />
+          <Case key={c.id} c={c} i={otherProjects.length + i} />
         ))}
       </div>
     </section>
@@ -214,7 +237,7 @@ export function Work() {
 export function Certs() {
   return (
     <section id="certs" className="section">
-      <SectionHead n="03" cmd="verify --certs --training" title="Certifications & training" />
+      <SectionHead n="04" cmd="verify --certs --training" title="Certifications & training" />
       <div className="certs">
         <article className="cert cert--feature">
           {/* Badge from the existing site; swap for the official file if Ishaan supplies a new one. */}
@@ -309,7 +332,7 @@ export function Certs() {
 export function Writeups() {
   return (
     <section id="writeups" className="section">
-      <SectionHead n="04" cmd="tail -f ./writeups" title="Write-ups" />
+      <SectionHead n="05" cmd="tail -f ./writeups" title="Write-ups" />
       <p className="lede">Walkthroughs and incident analyses, showing how I think through an investigation.</p>
       <div className="writeups">
         {writeupPlaceholders.map((w, i) => (
@@ -338,7 +361,7 @@ export function Contact() {
   ]
   return (
     <section id="contact" className="section">
-      <SectionHead n="05" cmd="./contact --open-channel" title="Open a channel" />
+      <SectionHead n="06" cmd="./contact --open-channel" title="Open a channel" />
       <div className="term term--contact">
         <div className="term__bar">
           <span /> <span /> <span /> <em>contact.sh</em>
